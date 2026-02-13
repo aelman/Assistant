@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ollama:*)",
+      "Bash(pip3 list:*)",
+      "Bash(netstat:*)",
+      "Bash(ss:*)",
+      "Bash(ls:*)",
+      "Bash(curl:*)",
+      "Bash(apt list:*)",
+      "WebFetch(domain:docs.ollama.com)",
+      "Bash(source:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)"
+    ]
+  }
+}

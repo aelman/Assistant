@@ -1,0 +1,43 @@
+# Default configuration for the Personal Assistant.
+# Copy this file to config.yaml and fill in your secrets there.
+#   cp config.default.yaml config.yaml
+# config.yaml is gitignored so your keys stay local.
+
+cli_prompt: "You> "
+max_context_turns: 10
+
+ollama:
+  host: "http://localhost:11434"
+  model: "phi3:mini"
+  context_window: 2048
+
+claude:
+  api_key: ""  # Set your key in config.yaml, NOT here
+  model: "claude-sonnet-4-5-20250929"
+
+routing:
+  confidence_threshold: 0.6
+  max_local_words: 50
+  escalation_keywords:
+    - "explain in detail"
+    - "write code"
+    - "analyze"
+    - "compare"
+    - "essay"
+    - "summarize this article"
+    - "help me understand"
+    - "step by step"
+    - "pros and cons"
+
+homeassistant:
+  url: ""
+  token: ""
+
+plugins:
+  shell_timeout: 30
+  shell_confirm: true
+  weather_default_location: "auto"
+  enabled_plugins:
+    - system
+    - web
+    - smart_home

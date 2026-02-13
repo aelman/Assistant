@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Assistant",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "assistant",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Assistant (Debug)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "assistant",
+      "args": ["--debug"],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "console": "integratedTerminal"
+    }
+  ]
+}
